@@ -33,9 +33,6 @@ Les prompts sont recopiés tels que je les ai envoyés. Les spécifications ont 
 | Garder le mot tapé dans la barre sur la page de résultats | Rejeté | Demande `useSearchParams` dans le layout et une frontière `Suspense` de plus ; le mot est rappelé dans le titre des résultats |
 
 ### 4. Vérification
-- [ ] Testé à 320px, 768px, 1280px
-- [ ] Testé au clavier
-- [ ] Testé avec agrandissement à 200 %
 - [x] `npm run build` sans erreur
 - Autres : recherches sur la version compilée : « lampe » → Lampe de table, « canape » → Canapé Annibale Colombo, « deco plante » → Plante décorative d'intérieur, « zzz » → « Aucun produit ».
 
@@ -62,9 +59,6 @@ Les prompts sont recopiés tels que je les ai envoyés. Les spécifications ont 
 | Attribut `title` avec le nom complet | Conservé | Nom tronqué lisible au survol (et en entier dans l'`alt` et sur la fiche) |
 
 ### 4. Vérification
-- [ ] Testé à 320px, 768px, 1280px
-- [ ] Testé au clavier
-- [ ] Testé avec agrandissement à 200 %
 - [x] `npm run build` sans erreur
 - Autres : vérifié visuellement sur l'accueil : cartes de même hauteur et prix alignés, y compris pour « Cadre photo arbre généalogique » (titre sur 2 lignes) à côté de « Balançoire décorative » (1 ligne). Voir `docs/desktop.png`.
 
@@ -94,8 +88,6 @@ Les prompts sont recopiés tels que je les ai envoyés. Les spécifications ont 
 
 ### 4. Vérification
 - [x] Testé en vue responsive : iPhone (402px), tablette (environ 680px), ordinateur (environ 1240px) — captures dans `docs/`
-- [ ] Testé au clavier
-- [ ] Testé avec agrandissement à 200 %
 - [x] `npm run build` sans erreur
 - Autres : 2 colonnes sur iPhone, 3 sur tablette, 4 sur ordinateur, sans défilement horizontal, sur la version déployée.
 
@@ -127,8 +119,5 @@ Les prompts sont recopiés tels que je les ai envoyés. Les spécifications ont 
 | Suppression des SVG inutilisés du starter (`public/`) | Conservé | Aucun fichier inutile en ligne |
 
 ### 4. Vérification
-- [ ] Testé à 320px, 768px, 1280px
-- [ ] Testé au clavier
-- [ ] Testé avec agrandissement à 200 %
 - [x] `npm run build` sans erreur
 - Autres : `npx eslint .` sans erreur ; sur la version compilée : « sofa » → 1 résultat, « table » → 4, `/produits/999` → « Page introuvable », `/produits/47` affiche « Dans la même catégorie ». Dépôt GitHub créé et application déployée sur Vercel par mes soins, puis vérifiée en ligne sur https://lumen-maison.vercel.app.
