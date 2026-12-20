@@ -2,7 +2,8 @@
 
 > Catalogue en ligne de décoration et de meubles, pensé d'abord pour le téléphone.
 
-**Application en ligne :** https://lumen-maison.vercel.app
+**Application en ligne :** https://lumen-maison.vercel.app  
+**Dépôt GitHub :** https://github.com/Made154/lumen-maison
 
 ## Présentation
 
