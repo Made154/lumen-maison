@@ -2,7 +2,7 @@
 
 > Catalogue en ligne de décoration et de meubles, pensé d'abord pour le téléphone.
 
-**Application en ligne :** https://A-COMPLETER.vercel.app
+**Application en ligne :** https://lumen-maison.vercel.app
 
 ## Présentation
 
